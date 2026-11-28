@@ -1,0 +1,9 @@
+{
+  "source": "A 素材.mp4",
+  "clips": [
+    { "action": "keep", "source": "A 素材.mp4", "start": "00:00:01", "end": "00:00:03" },
+    { "action": "keep", "source": "B 素材.mp4", "start": "00:00:02", "end": "00:00:05" },
+    { "action": "keep", "source": "A 素材.mp4", "start": "00:00:06", "end": "00:00:08" },
+    { "action": "keep", "start": "00:00:09", "end": "00:00:10" }
+  ]
+}

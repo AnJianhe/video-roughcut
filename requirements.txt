@@ -1,0 +1,9 @@
+# 视频粗剪 运行依赖
+# 安装：pip install -r requirements.txt
+
+pymediainfo==7.0.1
+uiautomation==2.0.29
+numpy==2.5.4
+pillow==13.0.0
+comtypes==1.4.17
+ImageIO==2.38.1

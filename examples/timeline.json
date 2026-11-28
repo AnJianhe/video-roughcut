@@ -1,0 +1,10 @@
+{
+  "source": "D:\\视频\\素材.mp4",
+  "clips": [
+    { "action": "keep", "start": "00:00:00", "end": "00:00:45" },
+    { "action": "cut",  "start": "00:00:45", "end": "00:01:20" },
+    { "action": "keep", "start": "00:01:20", "end": "00:02:50" },
+    { "action": "cut",  "start": "00:02:50", "end": "00:03:05" },
+    { "action": "keep", "start": "00:03:05", "end": "00:05:00" }
+  ]
+}
